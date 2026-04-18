@@ -128,8 +128,9 @@ Examples:
 - Blog scheduled/reminder flows:
   - `php cli.php blog reminder`
   - `php cli.php blog schedule`
-- Generic framework CLI help:
-  - `php wa.php help`
+- Generic framework CLI checks:
+  - pre-install safe: `php cli.php`
+  - installed-only (requires `wa-config/SystemConfig.class.php`): `php wa.php help`
 
 ### Area: plugin integrations (`wa-plugins/**`, app plugins)
 
@@ -164,7 +165,8 @@ Run the subset relevant to your change:
 - Auth sanity:
   - login, navigate, logout, login.
 - CLI sanity (if touched):
-  - `php wa.php help` and/or specific `php cli.php <app> <action>` command.
+  - pre-install safe: `php cli.php`
+  - installed-only: `php wa.php help` and/or specific `php cli.php <app> <action>` command.
 
 ## 7) Troubleshooting cheatsheet
 
